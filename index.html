@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Memória</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Título do jogo -->
+  <h1>Jogo da Memória</h1>
+
+  <!-- Placar dos jogadores -->
+  <div id="placar">
+    <div id="jogador1" class="jogador ativo">
+      Jogador 1: <span id="pontos1">0</span>
+    </div>
+
+    <!-- Mensagem da vez ou do resultado -->
+    <div id="mensagem">Jogador 1 começa!</div>
+
+    <div id="jogador2" class="jogador">
+      Jogador 2: <span id="pontos2">0</span>
+    </div>
+  </div>
+
+  <!-- As cartas serão criadas pelo JavaScript -->
+  <div id="tabuleiro"></div>
+
+  <!-- Botão para começar outra partida -->
+  <button id="novoJogo">Jogar novamente</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

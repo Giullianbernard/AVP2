@@ -1,0 +1,92 @@
+/* Cor de fundo da página */
+body {
+  background-color: #f1faee;
+  font-family: Arial;
+  color: #1d3557;
+  text-align: center;
+  margin: 20px;
+}
+
+/* Área que mostra os dois jogadores e a mensagem */
+#placar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 20px auto;
+  max-width: 700px;
+}
+
+/* Caixa de cada jogador */
+.jogador {
+  background-color: white;
+  border: 3px solid transparent;
+  border-radius: 8px;
+  padding: 10px;
+  width: 150px;
+}
+
+/* Destaca o jogador da vez */
+.jogador.ativo {
+  border-color: red;
+}
+
+/* Mensagem no centro do placar */
+#mensagem {
+  background-color: #1d3557;
+  color: white;
+  border-radius: 8px;
+  padding: 10px;
+  width: 200px;
+}
+
+/* Grade com 4 cartas por linha */
+#tabuleiro {
+  display: grid;
+  grid-template-columns: repeat(4, 100px);
+  gap: 10px;
+  justify-content: center;
+  background-color: #dce8f0;
+  padding: 15px;
+  max-width: 460px;
+  margin: auto;
+  border-radius: 10px;
+}
+
+/* Aparência básica de cada carta */
+.carta {
+  width: 100px;
+  height: 100px;
+  background-color: #0b1f33;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 40px;
+  cursor: pointer;
+}
+
+/* Mostra o símbolo da carta ao virar */
+.carta.virada {
+  background-color: white;
+  color: #1d3557;
+  border: 3px solid #457b9d;
+}
+
+/* Verde indica que o par foi encontrado */
+.carta.encontrada {
+  background-color: #90ee90;
+  color: #1d3557;
+  border: 3px solid green;
+}
+
+/* Botão fica escondido até o fim da partida */
+#novoJogo {
+  display: none;
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 18px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
