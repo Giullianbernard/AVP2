@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Jogo da Memória
 
 Um jogo da memória simples para dois jogadores, desenvolvido com HTML, CSS e JavaScript.
@@ -69,3 +70,6 @@ AVP2/
 ## Licença
 
 Este projeto foi criado para fins educacionais.
+=======
+ 
+>>>>>>> cc5a3f405bba6d52e211e934391e8d5f29cf8ba3
